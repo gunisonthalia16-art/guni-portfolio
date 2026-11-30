@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guni Sonthalia | Aspiring Computer Science Engineer</title>
+  <meta name="description" content="Personal Portfolio of Guni Sonthalia — Undergraduate Computer Science Engineering student at Rishihood University with a focus on technology, creativity, and problem-solving.">
+  <meta name="keywords" content="Guni Sonthalia, Portfolio, Computer Science, CSE, Rishihood University, Python, MySQL, Web Development">
+  <meta name="author" content="Guni Sonthalia">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background decorative elements -->
+  <div class="glow-orb glow-orb-1" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb-2" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb-3" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Guni Sonthalia Home">
+        <span class="logo-badge">GS</span>
+        <span class="logo-text">Guni<span class="dot">.</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#strengths" class="nav-link">Strengths</a></li>
+          <li><a href="#interests" class="nav-link">Interests</a></li>
+          <li><a href="#philosophy" class="nav-link">Philosophy</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary">Get in Touch</a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="hamburger" class="btn-icon hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-indicator"></span>
+            <span>Aspiring Computer Science Engineer</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Guni Sonthalia</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Undergraduate CSE student at <strong>Rishihood University, Sonipat</strong>. Bridging computational logic, analytical thinking, and creative curiosity to build purposeful technology solutions.
+          </p>
+
+          <div class="hero-tags">
+            <span class="tag-pill">🐍 Python Programming</span>
+            <span class="tag-pill">🗄️ MySQL Databases</span>
+            <span class="tag-pill">🎨 Creative Computing</span>
+            <span class="tag-pill">🚀 Lifelong Learner</span>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+            <a href="#about" class="btn btn-outline">
+              <span>About Me</span>
+            </a>
+          </div>
+
+          <div class="quick-stats-row">
+            <div class="stat-item">
+              <span class="stat-number">B.Tech</span>
+              <span class="stat-label">Computer Science</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">Rishihood</span>
+              <span class="stat-label">University, Sonipat</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Commitment to Growth</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-wrapper">
+          <div class="glass-card hero-code-card">
+            <div class="code-card-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-filename">guni_profile.py</span>
+            </div>
+            <div class="code-card-body">
+              <pre><code><span class="c-keyword">class</span> <span class="c-class">ComputerScienceEngineer</span>:
+    <span class="c-keyword">def</span> <span class="c-func">__init__</span>(<span class="c-param">self</span>):
+        <span class="c-param">self</span>.name = <span class="c-str">"Guni Sonthalia"</span>
+        <span class="c-param">self</span>.college = <span class="c-str">"Rishihood University"</span>
+        <span class="c-param">self</span>.discipline = <span class="c-str">"B.Tech CSE"</span>
+        <span class="c-param">self</span>.passion = [
+            <span class="c-str">"Algorithms"</span>, 
+            <span class="c-str">"Databases"</span>, 
+            <span class="c-str">"Creative Tech"</span>
+        ]
+        <span class="c-param">self</span>.philosophy = (
+            <span class="c-str">"Curiosity + Consistency"</span>
+        )
+
+    <span class="c-keyword">def</span> <span class="c-func">solve_problem</span>(<span class="c-param">self</span>, challenge):
+        <span class="c-keyword">return</span> challenge.break_down().solve()
+
+me = ComputerScienceEngineer()
+<span class="c-func">print</span>(<span class="c-str">f"Ready to collaborate &amp; innovate!"</span>)</code></pre>
+            </div>
+            <div class="card-footer-badge">
+              <div class="avatar-mini">GS</div>
+              <div class="avatar-info">
+                <strong>Guni Sonthalia</strong>
+                <small>Driven by curiosity &amp; logic</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-col">
+            <div class="glass-card about-main-card">
+              <h3 class="card-heading">Engineering with Purpose &amp; Creativity</h3>
+              <p class="paragraph">
+                I am a <strong>Computer Science Engineering</strong> student at <strong>Rishihood University, Sonipat</strong>, with an enduring interest in technology, creativity, and continuous learning.
+              </p>
+              <p class="paragraph">
+                I enjoy exploring new ideas, developing practical skills, and challenging myself to grow both personally and professionally. I aspire to build a career in technology while maintaining a balanced, meaningful, and impact-driven life.
+              </p>
+              <p class="paragraph">
+                My approach to software engineering combines a strong dedication to core fundamentals—like clean coding structures and algorithmic logic—with an appreciation for design, human empathy, and creative problem-solving.
+              </p>
+
+              <div class="about-highlights-grid">
+                <div class="highlight-box">
+                  <div class="highlight-icon">🎯</div>
+                  <div class="highlight-content">
+                    <h4>Core Focus</h4>
+                    <p>Strengthening programming fundamentals &amp; technical problem-solving</p>
+                  </div>
+                </div>
+                <div class="highlight-box">
+                  <div class="highlight-icon">💡</div>
+                  <div class="highlight-content">
+                    <h4>Creative Thinking</h4>
+                    <p>Bridging artistic aesthetics with structured software logic</p>
+                  </div>
+                </div>
+                <div class="highlight-box">
+                  <div class="highlight-icon">🤝</div>
+                  <div class="highlight-content">
+                    <h4>Collaboration</h4>
+                    <p>Open communication, team empathy, and active listening</p>
+                  </div>
+                </div>
+                <div class="highlight-box">
+                  <div class="highlight-icon">🌱</div>
+                  <div class="highlight-content">
+                    <h4>Continuous Growth</h4>
+                    <p>Persistent self-improvement and adaptability to new tools</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-sidebar-col">
+            <div class="glass-card personal-details-card">
+              <h4 class="sidebar-heading">Personal Snapshot</h4>
+              
+              <ul class="details-list">
+                <li>
+                  <span class="detail-label">Full Name:</span>
+                  <span class="detail-val">Guni Sonthalia</span>
+                </li>
+                <li>
+                  <span class="detail-label">Education:</span>
+                  <span class="detail-val">B.Tech Computer Science</span>
+                </li>
+                <li>
+                  <span class="detail-label">Institution:</span>
+                  <span class="detail-val">Rishihood University</span>
+                </li>
+                <li>
+                  <span class="detail-label">Location:</span>
+                  <span class="detail-val">Sonipat, Haryana, India</span>
+                </li>
+                <li>
+                  <span class="detail-label">Interests:</span>
+                  <span class="detail-val">Tech, Drawing, Music, Growth</span>
+                </li>
+                <li>
+                  <span class="detail-label">Status:</span>
+                  <span class="detail-val status-open"><span class="pulse-dot"></span> Open to Collaborations</span>
+                </li>
+              </ul>
+
+              <div class="sidebar-cta">
+                <a href="#contact" class="btn btn-primary btn-block">Send a Message</a>
+              </div>
+            </div>
+
+            <div class="glass-card quote-mini-card">
+              <div class="quote-symbol">“</div>
+              <p class="quote-mini-text">
+                "Growth comes from curiosity, consistency, and the willingness to learn from experience."
+              </p>
+              <span class="quote-author">— Personal Creed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-line"></div>
+          <p class="section-description">A strong foundation in computer science, mathematical thinking, and analytical problem solving.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge">Undergraduate Degree</div>
+              <h3 class="timeline-title">B.Tech in Computer Science Engineering</h3>
+              <h4 class="timeline-institute">Rishihood University, Sonipat</h4>
+              <p class="timeline-desc">
+                Currently pursuing an undergraduate degree in Computer Science Engineering. Dedicated to mastering programming fundamentals, algorithmic thinking, database management, and hands-on software development principles.
+              </p>
+              <div class="timeline-tags">
+                <span class="tag-pill">Computer Science Engineering</span>
+                <span class="tag-pill">Algorithms &amp; Logic</span>
+                <span class="tag-pill">Software Foundations</span>
+                <span class="tag-pill">Database Architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge">Senior Secondary</div>
+              <h3 class="timeline-title">Senior Secondary Education (Class XII)</h3>
+              <h4 class="timeline-institute">Central Board of Secondary Education (CBSE)</h4>
+              <p class="timeline-desc">
+                Completed secondary education with a specialized focus on <strong>Physics, Chemistry, Mathematics, and Informatics Practices</strong>. Cultivated a strong quantitative foundation, analytical reasoning, and early passion for computing.
+              </p>
+              <div class="timeline-tags">
+                <span class="tag-pill">Mathematics</span>
+                <span class="tag-pill">Informatics Practices</span>
+                <span class="tag-pill">Analytical Thinking</span>
+                <span class="tag-pill">CBSE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Competencies &amp; Toolkit</span>
+          <h2 class="section-title">Technical Skills &amp; Learning</h2>
+          <div class="section-line"></div>
+          <p class="section-description">Core technical capabilities, developer tools, and areas of active learning and practice.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming -->
+          <div class="glass-card skill-card">
+            <div class="skill-card-icon">🐍</div>
+            <h3 class="skill-card-title">Programming</h3>
+            <p class="skill-card-desc">Strengthening algorithmic problem solving and writing clean, structured code.</p>
+            <ul class="skill-pill-list">
+              <li><span class="check-icon">✓</span> Python Fundamentals</li>
+              <li><span class="check-icon">✓</span> Loops &amp; Control Flow</li>
+              <li><span class="check-icon">✓</span> Functions &amp; Modularity</li>
+              <li><span class="check-icon">✓</span> Problem-Solving Logic</li>
+              <li><span class="check-icon">✓</span> Algorithmic Thinking</li>
+            </ul>
+          </div>
+
+          <!-- Category 2: Database Management -->
+          <div class="glass-card skill-card">
+            <div class="skill-card-icon">🗄️</div>
+            <h3 class="skill-card-title">Database Management</h3>
+            <p class="skill-card-desc">Understanding relational data schemas, entity modeling, and query execution.</p>
+            <ul class="skill-pill-list">
+              <li><span class="check-icon">✓</span> MySQL Architecture</li>
+              <li><span class="check-icon">✓</span> Relational Data Modeling</li>
+              <li><span class="check-icon">✓</span> SQL Queries &amp; Filtering</li>
+              <li><span class="check-icon">✓</span> Table Design &amp; Keys</li>
+              <li><span class="check-icon">✓</span> Data Normalization Basics</li>
+            </ul>
+          </div>
+
+          <!-- Category 3: Development Tools -->
+          <div class="glass-card skill-card">
+            <div class="skill-card-icon">🛠️</div>
+            <h3 class="skill-card-title">Development &amp; CLI Tools</h3>
+            <p class="skill-card-desc">Modern workflows and environment setup for effective software engineering.</p>
+            <ul class="skill-pill-list">
+              <li><span class="check-icon">✓</span> Visual Studio Code</li>
+              <li><span class="check-icon">✓</span> Git &amp; Version Control Basics</li>
+              <li><span class="check-icon">✓</span> Linux Terminal / Bash</li>
+              <li><span class="check-icon">✓</span> CLI Navigation &amp; Scripting</li>
+              <li><span class="check-icon">✓</span> Debugging Workflows</li>
+            </ul>
+          </div>
+
+          <!-- Category 4: Creative Computing -->
+          <div class="glass-card skill-card">
+            <div class="skill-card-icon">🎮</div>
+            <h3 class="skill-card-title">Creative Computing</h3>
+            <p class="skill-card-desc">Synthesizing interactive logic, user experience design, and gamification concepts.</p>
+            <ul class="skill-pill-list">
+              <li><span class="check-icon">✓</span> Scratch Game Development</li>
+              <li><span class="check-icon">✓</span> Interactive Logic Design</li>
+              <li><span class="check-icon">✓</span> Event-Driven Programming</li>
+              <li><span class="check-icon">✓</span> Sprite Animations &amp; State</li>
+              <li><span class="check-icon">✓</span> Visual Storytelling</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Current Focus Callout Banner -->
+        <div class="glass-card focus-banner">
+          <div class="focus-icon">⚡</div>
+          <div class="focus-content">
+            <h4>Current Learning Focus</h4>
+            <p>
+              Actively focused on improving <strong>coding proficiency</strong>, <strong>logical reasoning</strong>, and <strong>algorithmic thinking</strong>. Exploring scalable database architecture and real-world system design principles.
+            </p>
+          </div>
+          <div class="focus-badge">In Progress</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Endeavors</span>
+          <h2 class="section-title">Projects &amp; Academic Interests</h2>
+          <div class="section-line"></div>
+          <p class="section-description">Practical explorations, database implementations, and hands-on coding initiatives.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Healthcare Database -->
+          <div class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-badge">Database Design</div>
+              <div class="project-year">MySQL</div>
+            </div>
+            <div class="project-icon-box">🏥</div>
+            <h3 class="project-title">Healthcare Database Management System</h3>
+            <p class="project-desc">
+              Designed and explored relational database schemas to efficiently organize healthcare records, patient history, doctor appointments, and medical department data using MySQL.
+            </p>
+            <div class="project-highlights">
+              <strong>Key Elements:</strong>
+              <ul>
+                <li>Schema modeling with primary &amp; foreign key relationships</li>
+                <li>Structured SQL queries for fast record retrieval</li>
+                <li>Data integrity and integrity constraint implementation</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="tag-pill">MySQL</span>
+              <span class="tag-pill">Relational Schema</span>
+              <span class="tag-pill">Healthcare Data</span>
+              <span class="tag-pill">SQL Queries</span>
+            </div>
+          </div>
+
+          <!-- Project 2: Python Programming Exercises -->
+          <div class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-badge">Core Programming</div>
+              <div class="project-year">Python</div>
+            </div>
+            <div class="project-icon-box">💻</div>
+            <h3 class="project-title">Python Problem-Solving &amp; Logic Suite</h3>
+            <p class="project-desc">
+              Developed a curated repository of programming exercises and algorithmic challenges to practice functional decomposition, recursive logic, and dynamic data structures in Python.
+            </p>
+            <div class="project-highlights">
+              <strong>Key Elements:</strong>
+              <ul>
+                <li>Algorithmic problem-solving through clean modular code</li>
+                <li>String manipulation, list comprehensions, and dictionaries</li>
+                <li>Automated test cases and edge condition evaluation</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="tag-pill">Python 3</span>
+              <span class="tag-pill">Functions &amp; Loops</span>
+              <span class="tag-pill">Algorithmic Logic</span>
+              <span class="tag-pill">VS Code</span>
+            </div>
+          </div>
+
+          <!-- Project 3: Scratch Game Development -->
+          <div class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-badge">Game Logic</div>
+              <div class="project-year">Scratch</div>
+            </div>
+            <div class="project-icon-box">🕹️</div>
+            <h3 class="project-title">Interactive Game Mechanics &amp; Design</h3>
+            <p class="project-desc">
+              Explored interactive game design and fundamental programming concepts by designing dynamic multi-level arcade games, incorporating event-driven triggers, collision detection, and score tracking.
+            </p>
+            <div class="project-highlights">
+              <strong>Key Elements:</strong>
+              <ul>
+                <li>Event-driven architecture and state machines</li>
+                <li>Real-time player physics, sprite interactions, and scoring</li>
+                <li>Engaging audio-visual feedback and creative level design</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="tag-pill">Scratch</span>
+              <span class="tag-pill">Game Design</span>
+              <span class="tag-pill">Event-Driven</span>
+              <span class="tag-pill">Creative Logic</span>
+            </div>
+          </div>
+
+          <!-- Project 4: Research & Innovation -->
+          <div class="glass-card project-card">
+            <div class="project-header">
+              <div class="project-badge">Exploration</div>
+              <div class="project-year">Academic</div>
+            </div>
+            <div class="project-icon-box">🔬</div>
+            <h3 class="project-title">Collaborative Research &amp; Innovation</h3>
+            <p class="project-desc">
+              Actively investigating emerging technological paradigms, interdisciplinary software applications, and collaborative problem-solving frameworks to address community and real-world challenges.
+            </p>
+            <div class="project-highlights">
+              <strong>Key Elements:</strong>
+              <ul>
+                <li>Exploration of technology-based problem solving</li>
+                <li>Literature survey and collaborative team ideation</li>
+                <li>Prototyping practical tech applications for societal impact</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="tag-pill">Research</span>
+              <span class="tag-pill">Innovation</span>
+              <span class="tag-pill">Interdisciplinary</span>
+              <span class="tag-pill">Teamwork</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRENGTHS & QUALITIES SECTION -->
+    <section class="section" id="strengths">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Core Attributes</span>
+          <h2 class="section-title">Strengths &amp; Personal Qualities</h2>
+          <div class="section-line"></div>
+          <p class="section-description">The mindset, interpersonal values, and habits that guide my academic and technical work.</p>
+        </div>
+
+        <div class="strengths-grid">
+          <div class="glass-card strength-card">
+            <div class="strength-icon">🧠</div>
+            <h3 class="strength-title">Creative Thinking &amp; Curiosity</h3>
+            <p class="strength-desc">An instinctive urge to ask "why" and "how", seeking novel perspectives to resolve technical roadblocks.</p>
+          </div>
+
+          <div class="glass-card strength-card">
+            <div class="strength-icon">🔄</div>
+            <h3 class="strength-title">Willingness to Learn &amp; Adapt</h3>
+            <p class="strength-desc">Quick to absorb new programming frameworks, welcoming feedback, and thriving in dynamic environments.</p>
+          </div>
+
+          <div class="glass-card strength-card">
+            <div class="strength-icon">🔍</div>
+            <h3 class="strength-title">Attention to Detail</h3>
+            <p class="strength-desc">Careful precision in code formatting, logic verification, and creating intuitive user experiences.</p>
+          </div>
+
+          <div class="glass-card strength-card">
+            <div class="strength-icon">🤝</div>
+            <h3 class="strength-title">Empathy &amp; Interpersonal Skills</h3>
+            <p class="strength-desc">Deep consideration for teammates and users, building an inclusive, encouraging team atmosphere.</p>
+          </div>
+
+          <div class="glass-card strength-card">
+            <div class="strength-icon">🛡️</div>
+            <h3 class="strength-title">Persistence &amp; Resilience</h3>
+            <p class="strength-desc">Steadfast determination when debugging complex errors and deciphering challenging algorithms.</p>
+          </div>
+
+          <div class="glass-card strength-card">
+            <div class="strength-icon">🪞</div>
+            <h3 class="strength-title">Reflective Thinking</h3>
+            <p class="strength-desc">Regular self-assessment and retrospection to continuously improve skills, workflow, and mindset.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERESTS & PASSIONS SECTION -->
+    <section class="section section-alt" id="interests">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Beyond Coding</span>
+          <h2 class="section-title">Interests &amp; Creative Outlets</h2>
+          <div class="section-line"></div>
+          <p class="section-description">Nurturing imagination, well-being, and artistic expression for a balanced life.</p>
+        </div>
+
+        <div class="interests-grid">
+          <div class="glass-card interest-card">
+            <div class="interest-icon-badge">🎨</div>
+            <h3>Drawing &amp; Creative Expression</h3>
+            <p>Engaging with fine arts, sketching, and digital aesthetics. Visual arts inspire my eye for UI/UX symmetry and software interfaces.</p>
+          </div>
+
+          <div class="glass-card interest-card">
+            <div class="interest-icon-badge">🎵</div>
+            <h3>Music &amp; Digital Aesthetics</h3>
+            <p>Appreciating sound design, rhythm, and harmonious composition that fuel focus, creativity, and deep cognitive work.</p>
+          </div>
+
+          <div class="glass-card interest-card">
+            <div class="interest-icon-badge">🚀</div>
+            <h3>Exploring Modern Tech</h3>
+            <p>Keeping pace with next-generation tools, open-source developments, and expanding my computational skillset daily.</p>
+          </div>
+
+          <div class="glass-card interest-card">
+            <div class="interest-icon-badge">🌱</div>
+            <h3>Personal Growth &amp; Well-being</h3>
+            <p>Practicing mindfulness, emotional intelligence, and maintaining a healthy balance between mental agility and inner calm.</p>
+          </div>
+
+          <div class="glass-card interest-card">
+            <div class="interest-icon-badge">🎤</div>
+            <h3>Public Speaking &amp; Communication</h3>
+            <p>Articulating technical ideas concisely, participating in academic discourse, and engaging diverse audiences with clarity.</p>
+          </div>
+
+          <div class="glass-card interest-card">
+            <div class="interest-icon-badge">✨</div>
+            <h3>Building Meaningful Connections</h3>
+            <p>Cultivating genuine relationships with peers, mentors, and community members through shared goals and mutual respect.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOALS, ASPIRATIONS & PHILOSOPHY -->
+    <section class="section" id="philosophy">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Guiding Principles</span>
+          <h2 class="section-title">Philosophy &amp; Vision</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="philosophy-wrapper">
+          <!-- Quote Callout -->
+          <div class="glass-card quote-banner">
+            <div class="quote-icon">“</div>
+            <blockquote class="main-quote">
+              I believe that growth comes from curiosity, consistency, and the willingness to learn from experience. I aim to approach challenges with an open mind, develop confidence in my abilities, and keep improving through practice and reflection.
+            </blockquote>
+            <cite class="main-quote-author">— Guni Sonthalia, Personal Philosophy</cite>
+          </div>
+
+          <!-- Vision & Long-term Goals Dual Grid -->
+          <div class="vision-goals-grid">
+            <div class="glass-card vision-card">
+              <div class="card-tag-badge">The Vision</div>
+              <h3 class="card-subheading">My North Star</h3>
+              <p class="vision-statement">
+                "To become a capable and creative technology professional who combines technical knowledge with empathy, innovation, and a commitment to continuous growth."
+              </p>
+              <div class="vision-pillars">
+                <span class="pillar-chip">Technical Mastery</span>
+                <span class="pillar-chip">Creative Empathy</span>
+                <span class="pillar-chip">Impactful Innovation</span>
+              </div>
+            </div>
+
+            <div class="glass-card goals-card">
+              <div class="card-tag-badge">Long-Term Goals</div>
+              <h3 class="card-subheading">Aspirations &amp; Outlook</h3>
+              <p class="goals-text">
+                My aspiration is to develop deep technical expertise and pursue high-impact opportunities in the software industry. I strive to contribute to meaningful software projects, learn alongside experienced engineering leaders, and ultimately work with pioneering technology organizations.
+              </p>
+              <p class="goals-text">
+                Alongside professional achievement, I hold firmly to the values of creativity, independence, lifelong learning, and a balanced, wholesome life.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
+          <div class="section-line"></div>
+          <p class="section-description">Whether you have an internship opportunity, a project to collaborate on, or just want to discuss tech and ideas, my inbox is open.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info-card">
+            <h3 class="contact-card-title">Contact Information</h3>
+            <p class="contact-card-desc">
+              Feel free to reach out directly through email or connect on professional platforms.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <strong>Location</strong>
+                  <p>Rishihood University, Sonipat, Haryana, India</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:guni.sonthalia@rishihood.edu.in" class="contact-link">guni.sonthalia@rishihood.edu.in</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">💼</div>
+                <div>
+                  <strong>Role Interest</strong>
+                  <p>CSE Internships, Software Projects, Tech Collaboration</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links-box">
+              <span class="social-label">Find Me Online:</span>
+              <div class="social-buttons">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/gunisonthalia16-art" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card contact-form-card">
+            <h3 class="contact-card-title">Send a Quick Message</h3>
+            <form id="contact-form" class="contact-form" onsubmit="event.preventDefault(); handleFormSubmit();">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Collaboration / Inquiry" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Hello Guni, I would love to connect with you regarding..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+              
+              <div id="form-feedback" class="form-feedback" style="display: none;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <a href="#hero" class="brand-logo footer-logo">
+          <span class="logo-badge">GS</span>
+          <span class="logo-text">Guni Sonthalia</span>
+        </a>
+        <p class="footer-tagline">
+          Aspiring Computer Science Engineer · Rishihood University
+        </p>
+      </div>
+
+      <div class="footer-center">
+        <p class="footer-copyright">
+          &copy; <span id="current-year">2026</span> Guni Sonthalia. Crafted with HTML &amp; CSS.
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <a href="#hero" class="back-to-top-btn" aria-label="Back to top" title="Scroll to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script for Theme Toggle, Navigation & Form Handling -->
+  <script src="script.js"></script>
+</body>
+</html>
